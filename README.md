@@ -2,6 +2,8 @@
 
 **Wpływ promocji, podwyżek cen i zmiany struktury cenowej na retencję i pozyskiwanie klientów subskrypcyjnych.**
 
+> **EN summary:** Cohort retention and pricing analysis in Python (pandas, seaborn) for a subscription product: 4,227 transactions from 1,057 customers, Nov 2023 – Mar 2026. Two price increases (promo ≤99 → 169 → 199 PLN) left month-1 retention flat at 48–49% while revenue grew ~5×. 44% of customers never return after their first purchase, so onboarding is the biggest growth lever.
+
 Projekt konkursowy realizowany na zlecenie [KajoDataSpace](https://kajodataspace.pl) i [Data Acolyte](https://dataacolyte.pl), kwiecień 2026.
 
 ![Dashboard](KDS_Dashboard.png)
@@ -68,7 +70,7 @@ Analiza odpowiada na trzy pytania postawione przez zlecającego:
 
 ```bash
 # Klonuj repo
-git clone https://github.com/TWOJ-USERNAME/kds-retention-analysis.git
+git clone https://github.com/leshien/kds-retention-analysis.git
 cd kds-retention-analysis
 
 # Zainstaluj zależności
