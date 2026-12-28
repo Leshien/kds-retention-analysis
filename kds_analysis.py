@@ -18,6 +18,7 @@ from matplotlib.colors import LinearSegmentedColormap, TwoSlopeNorm
 from matplotlib.patches import FancyBboxPatch, FancyArrowPatch
 import seaborn as sns
 import warnings
+from pathlib import Path
 warnings.filterwarnings('ignore')
 
 # ══════════════════════════════════════════════════════════════════════════════
@@ -68,7 +69,7 @@ plt.rcParams.update({
 # ══════════════════════════════════════════════════════════════════════════════
 # DATA LOADING / SYNTHETIC FALLBACK
 # ══════════════════════════════════════════════════════════════════════════════
-def load_data(path='/mnt/user-data/uploads/KDS_Transactions.xlsx'):
+def load_data(path=Path(__file__).parent / 'KDS Transactions.xlsx'):
     try:
         df = pd.read_excel(path)
         df.columns = ['date', 'client', 'amount']
@@ -938,7 +939,7 @@ if __name__ == '__main__':
     import matplotlib.dates
     import calendar as cal_module
 
-    OUTPUT = '/mnt/user-data/outputs/KDS_Dashboard.png'
+    OUTPUT = Path(__file__).parent / 'KDS_Dashboard.png'
 
     df_raw          = load_data()
     df, promo_m, hike1_m, hike_m = prepare_data(df_raw)
