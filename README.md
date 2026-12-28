@@ -74,7 +74,7 @@ git clone https://github.com/leshien/kds-retention-analysis.git
 cd kds-retention-analysis
 
 # Zainstaluj zależności
-pip install pandas numpy matplotlib seaborn openpyxl
+pip install -r requirements.txt
 
 # Uruchom analizę i wygeneruj dashboard
 python kds_analysis.py
